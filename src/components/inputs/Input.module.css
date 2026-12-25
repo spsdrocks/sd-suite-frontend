@@ -1,0 +1,52 @@
+/* Base input. Font size is set inline from the `size` prop (in rem);
+   padding, radius and border use em so they scale with the text. */
+.input {
+    --input-bg: var(--color-bg-primary);
+    --input-fg: var(--color-primary-dark);
+    --input-border: var(--color-border-primary);
+    --input-border-hover: var(--color-border-hover);
+    --input-border-focus: var(--color-border-focus);
+
+    display: block;
+    width: 100%;
+    padding: 0.5em 1em;
+    border-radius: 0.5em;
+    border: 0.08em solid var(--input-border);
+    background-color: var(--input-bg);
+    color: var(--input-fg);
+    font-family: var(--font-family);
+    line-height: 1.2;
+    transition: border-color 0.3s ease,
+                background-color 0.3s ease;
+}
+
+.input::placeholder {
+    color: var(--input-fg);
+    opacity: 0.5;
+}
+
+.input:hover:not(:disabled):not(:focus-visible) {
+    border-color: var(--input-border-hover);
+}
+
+.input:focus-visible {
+    outline: none;
+    border-color: var(--input-border-focus);
+}
+
+.input:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* Variants */
+
+.filled {
+    --input-bg: var(--color-bg-secondary);
+    --input-border: transparent;
+}
+
+.error {
+    --input-border: var(--color-error);
+    --input-border-focus: var(--color-error);
+}
