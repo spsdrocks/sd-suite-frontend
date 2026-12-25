@@ -1,0 +1,60 @@
+/* Primary Button */
+
+.button-primary {
+    background-color: var(--color-primary);
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s ease, 
+                scale 0.3s ease, 
+                color 0.3s ease;
+}
+
+.button-primary:hover:not(:disabled) {
+    background-color: var(--color-primary-dark);
+    color: var(--color-primary-light);
+}
+
+.button-primary:active:not(:disabled) {
+    scale: 0.95;
+}
+
+/* Secondary Button */
+
+.button-secondary {
+    background-color: var(--color-bg-primary);
+    border: 2px solid var(--color-primary);
+    color: var(--color-primary);
+    cursor: pointer;
+    transition: background-color 0.3s ease, 
+                scale 0.3s ease, 
+                color 0.3s ease;
+}
+
+.button-secondary:hover:not(:disabled) {
+    background-color: var(--color-primary);
+    color: white;
+}
+
+.button-secondary:active:not(:disabled) {
+    scale: 0.95;
+}
+
+/* Tertiary Button */
+
+.button-tertiary {
+    background-color: var(--color-bg-secondary);
+    color: var(--color-primary);
+    cursor: pointer;
+    transition: background-color 0.3s ease, 
+                scale 0.3s ease, 
+                color 0.3s ease;
+}
+
+.button-tertiary:hover:not(:disabled) {
+    background-color: var(--color-primary);
+    color: white;
+}
+
+.button-tertiary:active:not(:disabled) {
+    scale: 0.95;
+}

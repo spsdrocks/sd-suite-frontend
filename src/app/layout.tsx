@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
-import "./globals.css";
+import "../styles/variables.globals.css";
+import "../styles/globals.css";
+import "../styles/button.globals.css";
 
 export const metadata: Metadata = {
     title: "",

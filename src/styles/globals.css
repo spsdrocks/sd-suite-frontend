@@ -1,0 +1,26 @@
+* {
+    font-family: var(--font-family);
+    margin: 0;
+    padding: 0;
+    border: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--color-bg-primary);
+}
+
+.container-sm {
+    padding: var(--spacing-sm);
+    border-radius: var(--border-radius-sm);
+}
+
+.container-md {
+    padding: var(--spacing-md);
+    border-radius: var(--border-radius-md);
+}
+
+.container-lg {
+    padding: var(--spacing-lg);
+    border-radius: var(--border-radius-lg);
+}
