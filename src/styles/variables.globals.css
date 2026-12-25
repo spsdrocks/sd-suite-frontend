@@ -6,6 +6,13 @@
 
     --color-bg-primary: #F7F7F7;
     --color-bg-secondary: #EBEBEB;
+    --color-bg-tertiary: #D6D6D6;
+
+    --color-border-primary: #D6D6D6;
+    --color-border-hover: #C2C2C2;
+    --color-border-focus: var(--color-primary);
+
+    --color-error: #C0392B;
 
     /* Typography */
     --font-family: 'Inter', sans-serif;
@@ -25,4 +32,9 @@
     --border-radius-md: 1rem;
     --border-radius-lg: 1.5rem;
     --border-radius-round: 50%;
+
+    /* Shadows */
+    --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.1);
+    --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.1);
+    --shadow-lg: 0 10px 25px rgba(0, 0, 0, 0.1);
 }

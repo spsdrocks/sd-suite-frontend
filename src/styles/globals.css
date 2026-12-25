@@ -6,7 +6,7 @@
     box-sizing: border-box;
 }
 
-body {
+main {
     background-color: var(--color-bg-primary);
 }
 
