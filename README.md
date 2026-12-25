@@ -13,8 +13,8 @@ npm install
 npm run dev
 ```
 
-With the backend's local stack running, open http://suite.localhost:8080 or
-http://auth.localhost:8080.
+With the backend's local stack running, open http://suite.sd.localhost:8080 or
+http://auth.sd.localhost:8080.
 
 ## Home server
 
