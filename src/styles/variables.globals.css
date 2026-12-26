@@ -1,16 +1,20 @@
 :root {
+    color-scheme: light dark;
+
     /* Colors */
     --color-primary: #1F9298;
     --color-primary-light: #A9CDCF;
     --color-primary-dark: #0C383B;
 
-    --color-bg-primary: #F7F7F7;
-    --color-bg-secondary: #EBEBEB;
-    --color-bg-tertiary: #D6D6D6;
+    --color-bg-primary: light-dark(#F7F7F7, #1A1A1A);
+    --color-bg-secondary: light-dark(#EBEBEB, #2A2A2A);
+    --color-bg-tertiary: light-dark(#D6D6D6, #3A3A3A);
 
-    --color-border-primary: #D6D6D6;
-    --color-border-hover: #C2C2C2;
+    --color-border-primary: light-dark(#D6D6D6, #4A4A4A);
+    --color-border-hover: light-dark(#C2C2C2, #5A5A5A);
     --color-border-focus: var(--color-primary);
+
+    --color-text-primary: light-dark(#0C383B, #E6F2F2);
 
     --color-error: #C0392B;
 

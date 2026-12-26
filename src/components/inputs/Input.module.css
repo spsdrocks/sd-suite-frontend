@@ -2,8 +2,8 @@
    padding, radius and border use em so they scale with the text. */
 .input {
     --input-bg: var(--color-bg-primary);
-    --input-fg: var(--color-primary-dark);
-    --input-border: var(--color-border-primary);
+    --input-fg: var(--color-text-primary);
+    --input-border: var(--input-bg);
     --input-border-hover: var(--color-border-hover);
     --input-border-focus: var(--color-border-focus);
 

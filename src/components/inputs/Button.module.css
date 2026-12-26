@@ -9,8 +9,8 @@
     --btn-bg: var(--color-primary);
     --btn-fg: white;
     --btn-border: transparent;
-    --btn-bg-hover: var(--color-primary-dark);
-    --btn-fg-hover: var(--color-primary-light);
+    --btn-bg-hover: var(--color-primary-light);
+    --btn-fg-hover: var(--color-primary-dark);
 
     display: inline-flex;
     align-items: center;

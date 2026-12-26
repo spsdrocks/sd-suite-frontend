@@ -25,7 +25,7 @@
 /* Variants: pick the tone for each level so nested containers step in contrast */
 
 .primary {
-    background-color: var(--color-bg-primary);
+    background-color: var(--color-bg-secondary);
 }
 
 .secondary {
